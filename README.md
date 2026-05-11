@@ -2,7 +2,13 @@
 <h3 align="center">AI Developer -  Full-Stack Builder -  Problem Solver</h3>
 
 <p align="center">
-  I build privacy-first AI tools, practical full-stack applications, and real-world software that turns ideas into usable products.
+  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=700&lines=Building+privacy-first+AI+applications;Creating+full-stack+projects+with+real-world+impact;Learning%2C+building%2C+and+shipping+consistently">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=700&lines=Building+privacy-first+AI+applications;Creating+full-stack+projects+with+real-world+impact;Learning%2C+building%2C+and+shipping+consistently" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  I build privacy-first AI tools, practical full-stack applications, and software projects focused on real user problems.
 </p>
 
 <p align="center">
@@ -19,17 +25,17 @@
 
 ## 💫 About Me
 
-- 🎓 I'm **Navinkumar J**, a developer who enjoys building meaningful software with AI and modern technologies.
-- 🧠 My main areas of interest are **artificial intelligence, full-stack development, intelligent automation, and product-focused engineering**.
-- 🔭 I enjoy building projects that solve practical problems, not just demo ideas.
-- 🌱 Currently improving in **system design, scalable applications, and applied machine learning**.
-- ⚡ I like learning by shipping projects and improving them step by step.
+- 🎓 I'm **Navinkumar J**, a developer passionate about building meaningful software with AI and modern web technologies.
+- 🧠 I enjoy working on **artificial intelligence, full-stack engineering, intelligent automation, and product-oriented projects**.
+- 🔭 I focus on projects that solve practical problems and create real value for users.
+- 🌱 I'm currently sharpening my skills in **scalable application development, system design, and applied machine learning**.
+- ⚡ I believe the best way to learn is by building, improving, and shipping consistently.
 
 ***
 
 ## 🌐 Connect With Me
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/navin5447" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/navinkumar-j-ba16a8327/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
@@ -39,41 +45,36 @@
 ## 🚀 Featured Projects
 
 ### 🔹 Edgesoul
-**AI Emotional Companion** — a 100% local, privacy-first chatbot built with Python.
+**AI Emotional Companion** — a 100% local and privacy-first chatbot built with Python for safe, personal AI interaction.
 
 ### 🔹 Certisign-Blockchain
-**AI-Secured Blockchain Certificate Verification System** designed for trust, validation, and secure credential workflows.
+**AI-Secured Blockchain Certificate Verification System** for trusted, tamper-resistant academic and digital credential validation.
 
 ### 🔹 Nutritive-Ai
-**AI-powered nutrition tracker** for Indian foods with Gemini Vision support.
+**AI-powered nutrition tracker** for Indian foods using Gemini Vision to make diet analysis simpler and smarter.
 
 ### 🔹 BDH-Narrative-Reasoning
-A **continuous narrative reasoning** project created for the Kharagpur Data Science Hackathon.
+A **continuous narrative reasoning** project developed for the Kharagpur Data Science Hackathon.
 
-### 🔹 excel-sheet-manager
-A Python-based utility project focused on spreadsheet handling and automation workflows.
+### 🔹 frontend-intern-task
+A **frontend project task** demonstrating UI building, layout work, and practical web development skills.
 
 ### 🔹 Library-Management-
-A **library management system** using Core Java and Oracle Database.
+A **library management system** built with Core Java and Oracle Database.
 
 ***
 
 ## 🛠 Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle" />
-  <img src="https://img.shields.io/badge/AI-6C63FF?style=for-the-badge" alt="AI" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,react,nodejs,html,css,git,github,mysql" alt="Tech Stack Icons" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%20Projects-6C63FF?style=for-the-badge" alt="AI Projects" />
   <img src="https://img.shields.io/badge/Blockchain-121D33?style=for-the-badge&logo=blockchaindotcom&logoColor=white" alt="Blockchain" />
+  <img src="https://img.shields.io/badge/System%20Design-0F766E?style=for-the-badge" alt="System Design" />
+  <img src="https://img.shields.io/badge/Problem%20Solving-F59E0B?style=for-the-badge" alt="Problem Solving" />
 </p>
 
 ***
@@ -95,11 +96,11 @@ A **library management system** using Core Java and Oracle Database.
 
 - Building AI-first applications with practical user value
 - Improving full-stack architecture and clean project structure
-- Learning more about scalable systems and better engineering workflows
+- Learning scalable systems and better engineering workflows
 - Growing through real projects, hackathons, and continuous experimentation
 
 ***
 
 ## 📌 Profile Note
 
-> Build useful things. Learn deeply. Improve consistently.
+> Build useful things. Learn deeply. Improve consistently
