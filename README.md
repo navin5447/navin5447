@@ -59,9 +59,6 @@ A **continuous narrative reasoning** project developed for the Kharagpur Data Sc
 ### 🔹 frontend-intern-task
 A **frontend project task** demonstrating UI building, layout work, and practical web development skills.
 
-### 🔹 Library-Management-
-A **library management system** built with Core Java and Oracle Database.
-
 ***
 
 ## 🛠 Tech Stack
