@@ -79,12 +79,7 @@ A **frontend project task** demonstrating UI building, layout work, and practica
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=navin5447&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=navin5447&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=navin5447&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="./github-metrics.svg" alt="Naveen Kumar's GitHub Metrics" />
 </p>
 
 ***
